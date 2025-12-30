@@ -1,108 +1,139 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<title>Miguel Angel Ro.Sa. | Reformas en Baños y Cocinas</title>
-<meta name="description" content="Reformas de baños y cocinas, fontanería, pintura y cambio de bañera por plato de ducha. Presupuesto sin compromiso.">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<style>
-body{margin:0;font-family:Arial;background:#f4f4f4;color:#333}
-header{background:#2c3e50;color:#fff;padding:25px;text-align:center}
-header img{max-width:120px;margin-bottom:10px}
-nav{background:#34495e;padding:10px;text-align:center}
-nav a{color:#fff;margin:0 12px;text-decoration:none;font-weight:bold}
-section{background:#fff;margin:20px auto;padding:25px;max-width:1000px;border-radius:8px}
-h2{color:#2c3e50}
-.servicios{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
-.card{background:#ecf0f1;padding:15px;border-radius:6px}
-.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
-.galeria img{width:100%;border-radius:6px}
-.opinion{background:#ecf0f1;padding:15px;border-radius:6px;margin-bottom:10px}
-footer{background:#2c3e50;color:#fff;text-align:center;padding:15px}
-.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;
-padding:15px 20px;border-radius:50px;text-decoration:none;font-weight:bold}
-.llamar{position:fixed;bottom:80px;right:20px;background:#3498db;color:#fff;
-padding:15px 20px;border-radius:50px;text-decoration:none;font-weight:bold}
-form input, form textarea{width:100%;padding:10px;margin:5px 0}
-form button{background:#2c3e50;color:#fff;padding:10px 20px;border:none}
-</style>
+  <meta charset="UTF-8">
+  <title>Miguel Angel Ro.Sa. | Reformas y Fontanería</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 30px;
+      max-width: 1000px;
+      margin: auto;
+      background: white;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+    h2 {
+      color: #2c3e50;
+    }
+    .servicios {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: #ecf0f1;
+      padding: 15px;
+      border-radius: 6px;
+    }
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+    }
+    .galeria img {
+      width: 100%;
+      border-radius: 6px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #2c3e50;
+      color: white;
+      margin-top: 20px;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 15px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      z-index: 1000;
+    }
+  </style>
 </head>
 <body>
 
 <header>
-<img src="logo.png" alt="Logo Miguel Angel Ro.Sa.">
-<h1>Miguel Angel Ro.Sa.</h1>
-<p>Reformas profesionales en baños, cocinas y fontanería</p>
+  <h1>Miguel Angel Ro.Sa.</h1>
+  <p>Reformas en general · Baños · Cocinas · Fontanería</p>
 </header>
 
 <nav>
-<a href="#inicio">Inicio</a>
-<a href="#servicios">Servicios</a>
-<a href="#trabajos">Trabajos</a>
-<a href="#opiniones">Opiniones</a>
-<a href="#contacto">Contacto</a>
+  <a href="#inicio">Inicio</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#trabajos">Trabajos</a>
+  <a href="#contacto">Contacto</a>
 </nav>
 
 <section id="inicio">
-<h2>Reformas profesionales con garantía</h2>
-<p>Soy <strong>Miguel Angel Ro.Sa.</strong>, autónomo especializado en reformas de viviendas. Ofrezco un trato cercano, trabajo limpio y acabados de calidad.</p>
-<p>Mi compromiso es claro: <strong>seriedad, puntualidad y presupuestos sin sorpresas</strong>.</p>
+  <h2>Reformas de confianza, bien hechas y sin sorpresas</h2>
+  <p>Soy <strong>Miguel Angel Ro.Sa.</strong>, autónomo especializado en reformas de baños, cocinas, fontanería, pintura y cambio de bañera por plato de ducha.</p>
+  <p>Trabajo serio, limpio y con presupuestos claros.</p>
 </section>
 
 <section id="servicios">
-<h2>Servicios</h2>
-<div class="servicios">
-<div class="card">🛁 Reformas de baños</div>
-<div class="card">🍽️ Reformas de cocinas</div>
-<div class="card">🚿 Cambio de bañera por plato de ducha</div>
-<div class="card">🔧 Fontanería</div>
-<div class="card">🎨 Pintura interior</div>
-</div>
+  <h2>Servicios</h2>
+  <div class="servicios">
+    <div class="card">🛁 Reformas de baños</div>
+    <div class="card">🍽️ Reformas de cocinas</div>
+    <div class="card">🚿 Cambio de bañera por plato de ducha</div>
+    <div class="card">🔧 Fontanería</div>
+    <div class="card">🎨 Pintura interior</div>
+  </div>
 </section>
 
 <section id="trabajos">
-<h2>Trabajos realizados</h2>
-<div class="galeria">
-<img src="trabajo1.jpg">
-<img src="trabajo2.jpg">
-<img src="trabajo3.jpg">
-<img src="trabajo4.jpg">
-<img src="trabajo5.jpg">
-<img src="trabajo6.jpg">
-</div>
-</section>
-
-<section id="opiniones">
-<h2>Opiniones de clientes</h2>
-<div class="opinion">⭐⭐⭐⭐⭐ Muy profesional y puntual. Baño perfecto.</div>
-<div class="opinion">⭐⭐⭐⭐⭐ Trabajo limpio y rápido. Muy recomendable.</div>
-<div class="opinion">⭐⭐⭐⭐⭐ Cambio de bañera impecable.</div>
+  <h2>Trabajos realizados</h2>
+  <div class="galeria">
+    <img src="trabajo1.jpg" alt="Trabajo 1">
+    <img src="trabajo2.jpg" alt="Trabajo 2">
+    <img src="trabajo3.jpg" alt="Trabajo 3">
+    <img src="trabajo4.jpg" alt="Trabajo 4">
+    <img src="trabajo5.jpg" alt="Trabajo 5">
+    <img src="trabajo6.jpg" alt="Trabajo 6">
+  </div>
 </section>
 
 <section id="contacto">
-<h2>Contacto</h2>
-<p>📞 <strong>Teléfono:</strong> 611 440 231</p>
-<p>✉️ <strong>Email:</strong> Miguelangelrosa@hotmail.es</p>
-
-<h3>Formulario de contacto</h3>
-<form>
-<input type="text" placeholder="Nombre">
-<input type="email" placeholder="Email">
-<textarea placeholder="Mensaje"></textarea>
-<button>Enviar</button>
-</form>
-
-<h3>Zona de trabajo</h3>
-<iframe src="https://maps.google.com/maps?q=España&t=&z=6&ie=UTF8&iwloc=&output=embed"
-width="100%" height="250" style="border:0;"></iframe>
+  <h2>Contacto</h2>
+  <p><strong>Teléfono:</strong> 611 440 231</p>
+  <p><strong>Email:</strong> Miguelangelrosa@hotmail.es</p>
 </section>
 
 <footer>
-© Miguel Angel Ro.Sa. | Reformas y Fontanería
+  <p>© Miguel Angel Ro.Sa. - Reformas y Fontanería</p>
 </footer>
 
 <a class="whatsapp" href="https://wa.me/34611440231">💬 WhatsApp</a>
-<a class="llamar" href="tel:611440231">📞 Llamar</a>
 
 </body>
 </html>
